@@ -1,3 +1,6 @@
+## Estructura BBDD
+![image](https://github.com/user-attachments/assets/3d6756d5-c186-448e-8c25-751e2f51815d)
+
 ## Tablas
 
 ### 1. `nosotros`
