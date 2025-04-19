@@ -1,5 +1,3 @@
-# Documentación de BBDD EV1
-
 ## Tablas
 
 ### 1. `nosotros`
